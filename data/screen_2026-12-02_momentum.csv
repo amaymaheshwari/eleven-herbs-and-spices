@@ -1,0 +1,30 @@
+Ticker,Company,Price,% Above 20Q SMA,20Q SMA,30Q SMA,50Q SMA,P/B Ratio,Div Yield,ROE,Short % Float,Short Ratio (Days),Insider Signal,Insider Net Value (6mo),Insider Buys,Insider Sells,EPS Beats (4Q),Analyst (90d),Market Cap,Sector,Exchange
+AON,Aon Plc Class A,339.82,4.1%,326.50,293.31,223.54,7.14,—,43.6%,1.9%,2.6,BUYING,$+1.8M,1,4,✅ 4/4,↑0 ↓0,$72.10B,Finance,NYSE
+MLM,"Martin Marietta Materials, Inc.",540.03,7.8%,500.76,430.99,329.53,2.17,—,6.0%,5.4%,3.7,NEUTRAL,—,0,0,🔴 2/4,↑0 ↓0,$38.41B,Non-Energy Minerals,NYSE
+ADM,Archer-Daniels-Midland Company,67.86,4.4%,65.00,58.59,48.26,1.36,—,10.7%,3.8%,4.1,BUYING,$+197K,1,0,✅ 4/4,↑0 ↓0,$32.30B,Process Industries,NYSE
+ON,ON Semiconductor Corporation,72.42,5.6%,68.55,56.53,40.03,3.73,—,8.9%,10.2%,2.6,NEUTRAL,—,0,0,✅ 4/4,↑2 ↓0,$28.19B,Electronic Technology,NASDAQ
+SW,Smurfit Westrock PLC,41.59,5.1%,39.58,38.39,31.25,1.21,—,2.6%,5.1%,4.6,NEUTRAL,—,0,0,🔴 0/4,↑0 ↓0,$21.75B,Process Industries,NYSE
+BG,Bunge Global SA,92.17,0.8%,91.47,79.82,68.99,1.09,—,7.2%,6.3%,5.0,BUYING,$+2.5M,4,0,✅ 4/4,↑0 ↓0,$17.71B,Process Industries,NYSE
+CNH,CNH Industrial NV,12.28,3.5%,11.86,11.16,9.53,1.95,—,3.4%,4.8%,2.6,BUYING,$+567K,1,0,✅ 3/4,↑0 ↓0,$15.17B,Producer Manufacturing,NYSE
+TXT,Textron Inc.,83.32,5.0%,79.38,70.74,61.59,1.74,—,12.5%,5.4%,4.4,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$14.11B,Electronic Technology,NYSE
+ELS,"Equity LifeStyle Properties, Inc.",62.89,1.3%,62.07,61.33,49.79,6.98,—,22.3%,7.7%,5.2,NEUTRAL,—,0,0,🟡 1/4,↑0 ↓0,$12.25B,Finance,NYSE
+TTEK,"Tetra Tech, Inc.",36.73,9.8%,33.45,30.04,21.37,4.94,—,24.0%,5.5%,4.4,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$9.30B,Industrial Services,NASDAQ
+NNN,"NNN REIT, Inc.",41.08,7.1%,38.37,36.19,32.59,1.75,—,8.9%,5.6%,2.9,NEUTRAL,—,0,0,🟡 0/4,↑1 ↓0,$7.97B,Finance,NYSE
+DSGX,Descartes Systems Group Inc.,92.75,9.7%,84.52,75.67,54.94,4.82,—,11.9%,—,2.3,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$7.93B,Technology Services,NASDAQ
+AAON,"AAON, Inc.",82.15,4.2%,78.83,66.11,47.78,6.24,—,21.0%,8.9%,4.0,BUYING,$+110K,2,0,✅ 3/3,↑0 ↓0,$6.77B,Producer Manufacturing,NASDAQ
+JBTM,JBT Marel Corporation,125.07,9.3%,114.43,113.81,97.29,1.44,—,4.4%,9.2%,7.6,NEUTRAL,—,0,0,✅ 3/4,↑2 ↓0,$6.39B,Producer Manufacturing,NYSE
+GBCI,"Glacier Bancorp, Inc.",45.38,8.9%,41.69,41.01,34.84,1.36,—,8.8%,7.6%,7.0,BUYING,$+159K,2,0,🟡 2/4,↑0 ↓0,$5.91B,Finance,NYSE
+HRB,"H&R Block, Inc.",45.24,6.3%,42.58,34.17,28.06,,—,—,16.6%,8.1,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$5.50B,Consumer Services,NYSE
+NXE,NexGen Energy Ltd.,7.63,8.3%,7.04,5.62,3.97,3.80,—,-10.3%,—,9.2,NEUTRAL,—,0,0,🔴 0/4,↑1 ↓0,$5.25B,Non-Energy Minerals,NYSE
+MUR,Murphy Oil Corporation,33.45,1.6%,32.91,27.37,24.91,0.89,—,8.9%,10.3%,6.1,NEUTRAL,—,0,0,✅ 3/4,↑2 ↓0,$4.80B,Energy Minerals,NYSE
+BMI,"Badger Meter, Inc.",164.26,4.5%,157.11,131.47,93.96,7.21,—,18.7%,19.1%,6.8,BUYING,$+102K,1,0,🔴 1/4,↑0 ↓0,$4.69B,Producer Manufacturing,NYSE
+PRIM,Primoris Services Corporation,66.51,2.6%,64.85,50.81,38.78,2.25,—,6.0%,12.3%,2.8,BUYING,$+2K,1,0,✅ 3/4,↑1 ↓0,$3.49B,Industrial Services,NYSE
+KAI,Kadant Inc.,291.84,4.8%,278.59,234.72,166.85,3.28,—,11.7%,10.8%,6.4,NEUTRAL,—,0,0,✅ 4/4,—,$3.45B,Producer Manufacturing,NYSE
+ACLS,"Axcelis Technologies, Inc.",110.29,3.6%,106.47,82.36,55.88,3.06,—,9.8%,6.2%,3.2,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$3.41B,Producer Manufacturing,NASDAQ
+LRN,"Stride, Inc.",79.26,2.2%,77.58,60.97,43.49,1.99,—,20.9%,23.8%,7.7,BUYING,$+39.6M,5,0,✅ 4/4,↑0 ↓0,$3.33B,Consumer Services,NYSE
+AGO,Assured Guaranty Ltd.,71.82,1.9%,70.48,58.54,46.22,0.58,—,5.9%,8.8%,7.0,NEUTRAL,—,0,0,✅ 3/4,↑0 ↓0,$3.16B,Finance,NYSE
+CXT,"Crane NXT, Co.",54.50,9.4%,49.83,41.86,33.64,2.43,—,10.2%,18.9%,10.9,BUYING,$+878K,1,3,✅ 4/4,↑1 ↓0,$3.14B,Producer Manufacturing,NYSE
+MGEE,"MGE Energy, Inc.",79.35,4.4%,76.00,71.57,61.40,2.03,—,11.6%,5.1%,8.7,BUYING,$+42K,2,0,✅ 3/4,↑2 ↓0,$3.00B,Utilities,NASDAQ
+NHI,"National Health Investors, Inc.",60.08,0.3%,59.88,55.13,49.86,1.41,—,39.0%,4.8%,7.5,BUYING,$+155K,2,0,🔴 1/4,↑0 ↓0,$2.95B,Finance,NYSE
+HTO,H2O America,58.47,3.7%,56.41,56.27,49.22,1.28,—,5.6%,8.8%,3.7,BUYING,$+572K,5,2,🔴 1/4,↑1 ↓0,$2.83B,Utilities,NASDAQ
+DX,"Dynex Capital, Inc.",10.03,6.8%,9.39,8.90,7.79,0.92,—,-2.0%,7.3%,2.8,BUYING,$+421K,8,0,✅ 3/4,↑0 ↓0,$2.60B,Finance,NYSE
