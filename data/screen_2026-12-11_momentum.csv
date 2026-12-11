@@ -1,0 +1,27 @@
+Ticker,Company,Price,% Above 20Q SMA,20Q SMA,30Q SMA,50Q SMA,P/B Ratio,Div Yield,ROE,Short % Float,Short Ratio (Days),Insider Signal,Insider Net Value (6mo),Insider Buys,Insider Sells,EPS Beats (4Q),Analyst (90d),Market Cap,Sector,Exchange
+F,Ford Motor Company,11.41,3.3%,11.04,10.11,8.96,1.31,—,-18.5%,0.0%,—,BUYING,$+149K,1,0,✅ 3/4,↑0 ↓0,$45.56B,Consumer Durables,NYSE
+MLM,"Martin Marietta Materials, Inc.",542.90,8.4%,500.90,431.09,329.59,2.19,—,6.0%,6.8%,4.8,NEUTRAL,—,0,0,🔴 2/4,↑0 ↓0,$38.61B,Non-Energy Minerals,NYSE
+TXT,Textron Inc.,80.87,2.0%,79.26,70.65,61.54,1.69,—,12.5%,5.9%,3.5,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$13.70B,Electronic Technology,NYSE
+NNN,"NNN REIT, Inc.",40.28,5.1%,38.33,36.16,32.57,1.72,—,8.9%,5.4%,2.9,NEUTRAL,—,0,0,🟡 0/4,↑1 ↓0,$7.81B,Finance,NYSE
+DSGX,Descartes Systems Group Inc.,88.38,4.8%,84.30,75.53,54.85,4.45,—,11.9%,—,2.8,NEUTRAL,—,0,0,🟡 2/3,↑0 ↓0,$7.56B,Technology Services,NASDAQ
+SPXC,"SPX Technologies, Inc.",139.53,3.0%,135.42,107.36,74.42,2.86,—,13.2%,4.0%,2.4,BUYING,$+634K,2,0,✅ 4/4,↑1 ↓0,$6.99B,Producer Manufacturing,NYSE
+STAG,"STAG Industrial, Inc.",35.90,9.5%,32.78,30.59,24.72,1.90,—,7.6%,5.2%,6.1,NEUTRAL,—,0,0,🟡 2/4,↑0 ↓0,$6.92B,Finance,NYSE
+JBTM,JBT Marel Corporation,122.36,7.1%,114.30,113.72,97.24,1.41,—,4.4%,9.9%,8.3,NEUTRAL,—,0,0,✅ 3/4,↑1 ↓0,$6.25B,Producer Manufacturing,NYSE
+CMC,Commercial Metals Company,55.77,4.0%,53.61,43.62,32.22,1.31,—,14.8%,6.8%,5.3,BUYING,$+604K,2,0,✅ 3/4,↑0 ↓0,$6.13B,Non-Energy Minerals,NYSE
+RLI,RLI Corp.,64.66,9.7%,58.95,51.47,39.58,3.50,—,22.1%,8.8%,8.3,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$5.93B,Finance,NYSE
+AN,"AutoNation, Inc.",179.17,7.0%,167.43,137.50,102.25,2.55,—,30.2%,13.8%,5.8,BUYING,$+39K,5,2,✅ 4/4,↑0 ↓0,$5.73B,Retail Trade,NYSE
+MIDD,Middleby Corporation,126.16,7.6%,117.28,115.07,106.90,4.20,—,11.5%,4.5%,2.7,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$5.49B,Producer Manufacturing,NASDAQ
+GBCI,"Glacier Bancorp, Inc.",41.42,0.6%,41.17,40.56,34.48,1.24,—,8.8%,8.4%,10.1,BUYING,$+159K,2,0,🟡 2/4,↑0 ↓0,$5.39B,Finance,NYSE
+NXE,NexGen Energy Ltd.,7.23,2.9%,7.02,5.60,3.96,3.60,—,-10.3%,—,8.3,NEUTRAL,—,0,0,🔴 0/4,↑1 ↓0,$4.97B,Non-Energy Minerals,NYSE
+HRI,"Herc Holdings, Inc.",142.84,5.3%,135.70,115.61,86.62,2.40,—,6.3%,11.8%,6.5,BUYING,$+503K,1,0,✅ 4/4,↑0 ↓0,$4.78B,Finance,NYSE
+FELE,"Franklin Electric Co., Inc.",99.00,5.9%,93.46,84.37,65.12,3.02,—,14.4%,2.9%,3.5,NEUTRAL,—,0,0,✅ 3/4,↑0 ↓0,$4.37B,Producer Manufacturing,NASDAQ
+NNI,"Nelnet, Inc. Class A",115.51,9.2%,105.76,92.23,72.54,1.08,—,7.2%,5.3%,6.1,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$4.06B,Finance,NYSE
+FIZZ,National Beverage Corp.,39.61,0.8%,39.28,36.70,31.07,10.09,—,40.1%,16.0%,11.8,BUYING,$+8K,1,0,🔴 0/4,↑0 ↓0,$3.71B,Consumer Non-Durables,NASDAQ
+CVBF,CVB Financial Corp.,19.87,6.4%,18.67,17.82,16.37,1.11,—,8.5%,8.0%,7.9,BUYING,$+258K,3,1,✅ 3/4,↑0 ↓0,$3.47B,Finance,NASDAQ
+LRN,"Stride, Inc.",81.63,5.1%,77.70,61.05,43.54,2.05,—,20.9%,24.6%,9.2,BUYING,$+49.3M,6,0,✅ 4/4,↑0 ↓0,$3.43B,Consumer Services,NYSE
+CALM,"Cal-Maine Foods, Inc.",66.57,2.7%,64.79,53.25,45.44,1.22,—,2.2%,15.4%,6.2,NEUTRAL,—,0,0,🔴 2/4,↑0 ↓0,$3.11B,Process Industries,NASDAQ
+NHI,"National Health Investors, Inc.",61.51,2.6%,59.95,55.18,49.89,1.45,—,39.0%,4.9%,5.6,BUYING,$+155K,2,0,🔴 1/4,↑0 ↓0,$3.02B,Finance,NYSE
+MGEE,"MGE Energy, Inc.",78.62,3.5%,75.97,71.55,61.38,2.01,—,11.6%,5.4%,7.2,BUYING,$+42K,2,0,✅ 3/4,↑2 ↓0,$2.97B,Utilities,NASDAQ
+HTO,H2O America,59.49,5.4%,56.46,56.31,49.24,1.31,—,5.6%,8.3%,3.8,BUYING,$+572K,5,2,🔴 1/4,↑1 ↓0,$2.87B,Utilities,NASDAQ
+DX,"Dynex Capital, Inc.",10.04,6.9%,9.39,8.90,7.79,0.92,—,-2.0%,7.7%,3.1,BUYING,$+421K,8,0,✅ 3/4,↑0 ↓0,$2.61B,Finance,NYSE
+FRME,First Merchants Corporation,35.09,1.1%,34.72,33.23,30.01,0.84,—,7.8%,5.1%,7.2,BUYING,$+148K,1,1,✅ 3/4,↑0 ↓0,$2.20B,Finance,NASDAQ
