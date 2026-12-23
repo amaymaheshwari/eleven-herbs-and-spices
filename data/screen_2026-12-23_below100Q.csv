@@ -1,0 +1,35 @@
+Ticker,Company,Price,52W High,% Off 52W High,100Q SMA,30Q SMA,50Q SMA,100Q SMA,% Below SMA,P/B Ratio,Div Yield,ROE,Short % Float,Short Ratio (Days),Insider Signal,Insider Net Value (6mo),Insider Buys,Insider Sells,EPS Beats (4Q),Analyst (90d),Market Cap,Sector,Exchange
+AIG,"American International Group, Inc.",76.31,86.78,12.1%,217.63,58.53,52.62,217.63,64.9%,1.02,—,8.2%,2.7%,3.3,SELLING,$-18.1M,1,1,✅ 4/4,↑0 ↓0,$39.33B,Finance,NYSE
+PCG,PG&E Corporation,14.78,19.16,22.8%,26.75,14.25,26.67,26.75,44.7%,0.99,—,9.3%,0.0%,—,SELLING,$-2.9M,1,3,🟡 2/4,↑0 ↓0,$32.46B,Utilities,NYSE
+FISV,"Fiserv, Inc.",49.26,70.41,30.0%,53.84,114.92,93.73,53.84,8.5%,1.24,—,-17.0%,—,—,BUYING,$+520K,1,0,✅ 3/4,↑0 ↓0,$26.18B,Commercial Services,NASDAQ
+GIS,"General Mills, Inc.",30.39,49.59,38.7%,31.61,51.00,45.58,31.61,3.9%,1.93,—,-5.2%,9.5%,4.5,SELLING,$-869K,0,2,✅ 3/4,↑0 ↓0,$16.22B,Consumer Non-Durables,NYSE
+APA,APA Corporation,41.62,52.96,21.4%,42.31,26.83,30.22,42.31,1.6%,1.97,—,33.0%,9.1%,4.1,BUYING,$+1.1M,1,0,✅ 4/4,↑1 ↓0,$13.89B,Energy Minerals,NASDAQ
+FIS,"Fidelity National Information Services, Inc.",24.39,68.37,64.3%,47.01,76.90,74.69,47.01,48.1%,0.78,—,23.0%,5.4%,2.2,BUYING,$+110K,2,0,🟡 1/4,↑0 ↓0,$12.65B,Technology Services,NYSE
+CDE,"Coeur Mining, Inc.",12.19,27.77,56.1%,17.86,8.22,7.48,17.86,31.8%,1.20,—,10.3%,5.9%,1.6,SELLING,$-1.1M,0,4,🔴 1/4,↑0 ↓0,$12.49B,Non-Energy Minerals,NYSE
+RIG,Transocean Ltd.,4.79,7.66,37.4%,29.68,4.35,7.16,29.68,83.8%,0.63,—,3.5%,32.2%,5.9,BUYING,$+148K,2,1,🔴 1/4,↑0 ↓0,$10.59B,Industrial Services,NYSE
+HRL,Hormel Foods Corporation,18.54,26.60,30.3%,18.84,32.08,30.19,18.84,1.6%,1.29,—,6.4%,7.5%,4.0,SELLING,$-2.0M,1,2,✅ 3/4,↑0 ↓0,$10.05B,Consumer Non-Durables,NYSE
+AA,Alcoa Corporation,35.89,84.38,57.5%,38.50,37.29,34.44,38.50,6.8%,1.15,—,21.1%,6.2%,3.5,SELLING,$-1.3M,0,4,🔴 2/4,↑1 ↓0,$9.53B,Non-Energy Minerals,NYSE
+CLF,Cleveland-Cliffs Inc,13.19,15.35,14.1%,19.62,14.15,11.20,19.62,32.8%,1.32,—,-8.3%,10.3%,3.8,BUYING,$+2.8M,4,0,✅ 4/4,↑0 ↓0,$7.37B,Non-Energy Minerals,NYSE
+SM,SM Energy Company,29.59,41.56,28.8%,29.95,26.34,25.13,29.95,1.2%,0.90,—,15.0%,8.2%,4.6,SELLING,$-788K,0,2,🟡 2/4,↑1 ↓0,$7.01B,Energy Minerals,NYSE
+MOS,Mosaic Company,22.55,32.25,30.1%,28.83,28.78,27.35,28.83,21.8%,0.63,—,-9.3%,15.2%,3.8,SELLING,$-509K,0,1,🔴 0/4,↑0 ↓0,$6.92B,Process Industries,NYSE
+ARE,"Alexandria Real Estate Equities, Inc.",38.93,59.76,34.9%,65.52,103.06,93.32,65.52,40.6%,0.45,—,-9.1%,5.0%,3.2,SELLING,$-3.5M,2,6,🔴 2/4,↑0 ↓0,$6.77B,Finance,NYSE
+TAP,Molson Coors Beverage Company Class B,36.18,54.82,34.0%,38.80,44.99,51.00,38.80,6.8%,0.62,—,8.7%,22.0%,6.7,NEUTRAL,—,0,0,✅ 3/4,↑0 ↓0,$6.72B,Consumer Non-Durables,NYSE
+NOV,NOV Inc.,17.74,21.93,19.1%,27.09,15.37,22.94,27.09,34.5%,1.01,—,2.3%,13.5%,7.0,—,—,0,0,🔴 1/4,↑0 ↓0,$6.35B,Industrial Services,NYSE
+CAG,"Conagra Brands, Inc.",13.11,20.32,35.5%,16.52,23.16,22.88,16.52,20.7%,0.98,—,-24.9%,12.9%,4.3,BUYING,$+511K,1,0,✅ 3/4,↑0 ↓0,$6.15B,Consumer Non-Durables,NYSE
+CPB,Campbell's Company,19.99,29.98,33.3%,26.76,35.31,34.84,26.76,25.3%,1.55,—,7.6%,24.3%,5.9,NEUTRAL,—,0,0,🟡 2/4,—,$5.95B,Consumer Non-Durables,NASDAQ
+PTEN,"Patterson-UTI Energy, Inc.",10.93,13.39,18.4%,13.03,8.68,10.92,13.03,16.1%,1.35,—,-0.8%,7.9%,3.3,SELLING,$-13.7M,0,6,✅ 3/4,↑0 ↓0,$4.04B,Energy Minerals,NASDAQ
+MAT,"Mattel, Inc.",13.96,22.48,37.9%,18.09,18.00,19.11,18.09,22.8%,1.70,—,21.8%,15.6%,6.2,SELLING,$-587K,0,1,🔴 1/4,↑0 ↓0,$3.97B,Consumer Durables,NASDAQ
+FLG,"Flagstar Bank, National Association",9.30,15.44,39.7%,21.01,20.77,23.30,21.01,55.7%,0.52,—,1.2%,0.0%,—,BUYING,$+50.8M,5,0,🔴 1/4,↑0 ↓0,$3.68B,Finance,NYSE
+UCB,"United Community Banks, Inc.",30.36,38.63,21.4%,35.22,27.11,23.77,35.22,13.8%,1.04,—,4.1%,6.2%,7.1,SELLING,$-858K,2,3,🟡 0/4,↑0 ↓0,$3.59B,Finance,NYSE
+FBP,First Bancorp,21.25,29.88,28.9%,49.08,14.61,10.79,49.08,56.7%,1.71,—,19.4%,7.6%,6.1,SELLING,$-1.5M,0,4,✅ 4/4,↑0 ↓0,$3.16B,Finance,NYSE
+CRK,"Comstock Resources, Inc.",10.56,25.85,59.1%,61.59,11.91,11.32,61.59,82.8%,1.19,—,16.8%,38.9%,10.8,BUYING,$+8.3M,1,0,🔴 2/4,↑2 ↓0,$3.13B,Energy Minerals,NYSE
+HOG,"Harley-Davidson, Inc.",29.91,35.38,15.5%,32.20,30.59,33.60,32.20,7.1%,1.00,—,-4.0%,21.7%,7.5,BUYING,$+1.3M,3,4,🔴 1/4,↑0 ↓0,$2.97B,Consumer Durables,NYSE
+SBCF,Seacoast Banking Corporation of Florida,27.48,36.27,24.2%,33.47,26.68,23.47,33.47,17.9%,1.02,—,6.7%,5.7%,6.6,SELLING,$-1.2M,0,5,🟡 1/4,↑0 ↓0,$2.64B,Finance,NASDAQ
+KSS,Kohl's Corporation,22.74,28.78,21.0%,27.07,23.03,27.15,27.07,16.0%,0.58,—,12.4%,32.7%,6.6,SELLING,$-1.6M,0,5,✅ 4/4,↑0 ↓0,$2.43B,Retail Trade,NYSE
+NEOG,Neogen Corp,10.72,14.26,24.8%,14.80,22.08,23.72,14.80,27.6%,1.12,—,-2.7%,7.2%,4.5,SELLING,$-110K,1,1,✅ 4/4,↑0 ↓0,$2.35B,Health Technology,NASDAQ
+PENN,"PENN Entertainment, Inc.",17.32,22.36,22.5%,18.15,34.16,28.56,18.15,4.6%,1.22,—,-0.5%,15.1%,4.8,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$2.33B,Consumer Services,NASDAQ
+DXC,DXC Technology Co.,14.19,16.38,13.4%,23.58,22.37,33.08,23.58,39.8%,0.72,—,3.7%,15.4%,5.2,NEUTRAL,—,0,0,🟡 2/4,↑0 ↓0,$2.31B,Technology Services,NYSE
+PRGO,Perrigo Co. Plc,16.44,17.07,3.7%,41.75,27.05,45.73,41.75,60.6%,0.94,—,-50.2%,25.5%,11.0,NEUTRAL,—,0,0,✅ 3/4,↑0 ↓0,$2.31B,Health Technology,NYSE
+NWL,Newell Brands Inc,5.21,7.17,27.4%,13.58,10.28,15.29,13.58,61.7%,0.94,—,-12.8%,16.0%,6.6,SELLING,$-1.8M,0,4,🟡 2/4,↑0 ↓0,$2.20B,Producer Manufacturing,NASDAQ
+AAP,"Advance Auto Parts, Inc.",35.76,65.20,45.2%,76.86,102.23,112.30,76.86,53.5%,0.95,—,5.6%,25.3%,5.3,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$2.17B,Retail Trade,NYSE
+MAN,ManpowerGroup Inc.,44.12,63.88,30.9%,48.22,61.45,63.31,48.22,8.5%,0.96,—,5.8%,12.9%,6.9,—,—,0,0,✅ 3/4,↑0 ↓0,$2.05B,Commercial Services,NYSE
