@@ -1,0 +1,37 @@
+Ticker,Company,Price,52W High,% Off 52W High,30Q SMA,30Q SMA,50Q SMA,100Q SMA,% Below SMA,P/B Ratio,Div Yield,ROE,Short % Float,Short Ratio (Days),Insider Signal,Insider Net Value (6mo),Insider Buys,Insider Sells,EPS Beats (4Q),Analyst (90d),Market Cap,Sector,Exchange
+PFE,Pfizer Inc.,26.41,31.44,16.0%,27.97,27.97,25.39,18.05,5.6%,1.69,—,4.4%,3.0%,4.9,BUYING,$+2.9M,3,1,✅ 4/4,↑0 ↓0,$150.53B,Health Technology,NYSE
+CNC,Centene Corporation,64.34,78.08,17.6%,64.93,64.93,56.18,31.67,0.9%,1.43,—,6.8%,2.8%,2.3,SELLING,$-6.9M,0,3,✅ 4/4,↑0 ↓0,$31.85B,Health Services,NYSE
+TROW,"T. Rowe Price Group, Inc.",91.92,122.00,24.7%,102.39,102.39,85.07,55.37,10.2%,1.72,—,19.2%,16.3%,14.7,SELLING,$-1.1M,0,1,✅ 3/4,↑1 ↓0,$19.61B,Finance,NASDAQ
+SW,Smurfit Westrock PLC,37.43,52.65,28.9%,38.25,38.25,31.17,,2.2%,1.09,—,2.6%,4.7%,4.6,NEUTRAL,—,0,0,🔴 0/4,↑1 ↓0,$19.57B,Process Industries,NYSE
+AMCR,Amcor PLC,40.10,50.94,21.3%,42.12,42.12,38.74,,4.8%,1.58,—,9.3%,5.1%,6.8,—,—,0,0,🔴 2/4,↑0 ↓0,$18.54B,Process Industries,NYSE
+SWK,"Stanley Black & Decker, Inc.",96.90,122.68,21.0%,98.49,98.49,96.77,65.27,1.6%,1.63,—,9.4%,6.2%,4.2,SELLING,$-3.2M,0,2,✅ 4/4,↑0 ↓0,$14.41B,Consumer Durables,NYSE
+GME,GameStop Corp. Class A,20.88,28.30,26.2%,23.38,23.38,16.01,10.08,10.7%,1.38,—,13.1%,9.7%,5.0,BUYING,$+81.0M,9,4,🟡 2/3,↑2 ↓0,$10.54B,Retail Trade,NYSE
+BIO,"Bio-Rad Laboratories, Inc. Class A",346.02,396.23,12.7%,413.40,413.40,328.18,204.68,16.3%,1.22,—,14.3%,0.0%,—,SELLING,$-320.7M,0,5,🔴 2/4,↑1 ↓0,$9.29B,Health Technology,NYSE
+UHAL,U-Haul Holding Company,51.89,76.45,32.1%,55.53,55.53,47.05,27.00,6.6%,1.30,—,0.8%,11.9%,7.5,—,—,0,0,🔴 0/4,—,$9.09B,Finance,NYSE
+REXR,"Rexford Industrial Realty, Inc.",35.82,41.60,13.9%,41.86,41.86,32.48,,14.4%,1.10,—,-5.9%,7.3%,5.1,—,—,0,0,✅ 3/4,↑1 ↓0,$7.60B,Finance,NYSE
+DAR,Darling Ingredients Inc,48.69,69.98,30.4%,49.21,49.21,36.01,22.60,1.0%,1.42,—,16.8%,4.3%,3.3,SELLING,$-2.0M,2,6,✅ 4/4,↑0 ↓0,$7.54B,Consumer Non-Durables,NYSE
+WAL,Western Alliance Bancorp,61.55,97.23,36.7%,63.29,63.29,52.29,,2.8%,0.90,—,13.2%,0.0%,0.0,BUYING,$+247K,1,0,🔴 1/4,↑2 ↓0,$6.62B,Finance,NYSE
+AGCO,AGCO Corporation,95.64,143.78,33.5%,97.86,97.86,77.27,52.33,2.3%,1.62,—,6.5%,8.0%,6.0,SELLING,$-60.7M,1,7,✅ 3/4,↑0 ↓0,$6.59B,Producer Manufacturing,NYSE
+CBSH,"Commerce Bancshares, Inc.",44.13,58.02,23.9%,49.82,49.82,43.25,29.73,11.4%,1.57,—,14.9%,5.9%,7.6,SELLING,$-4.4M,0,9,✅ 3/4,↑0 ↓0,$6.56B,Finance,NASDAQ
+GIL,Gildan Activewear Inc.,33.20,73.69,54.9%,36.07,36.07,32.11,20.96,8.0%,1.72,—,13.3%,6.6%,6.0,NEUTRAL,—,0,0,🟡 2/4,↑0 ↓0,$6.15B,Consumer Non-Durables,NYSE
+LAD,"Lithia Motors, Inc.",276.13,439.49,37.2%,279.11,279.11,204.02,112.62,1.1%,0.91,—,11.8%,13.8%,8.3,SELLING,$-169K,0,3,✅ 3/4,↑0 ↓0,$5.97B,Retail Trade,NYSE
+GBCI,"Glacier Bancorp, Inc.",38.50,54.58,29.5%,39.45,39.45,33.44,21.48,2.4%,1.16,—,8.8%,8.7%,10.4,BUYING,$+179K,3,0,🟡 2/4,↑0 ↓0,$5.01B,Finance,NYSE
+WFG,West Fraser Timber Co. Ltd.,59.17,76.99,23.1%,67.00,67.00,57.23,,11.7%,0.85,—,-17.7%,—,11.5,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$4.63B,Non-Energy Minerals,NYSE
+SON,Sonoco Products Company,43.79,60.67,27.8%,47.25,47.25,42.63,29.56,7.3%,1.55,—,-6.9%,12.6%,10.8,BUYING,$+234K,1,1,🟡 2/4,↑1 ↓0,$4.33B,Process Industries,NYSE
+SLGN,Silgan Holdings Inc.,37.34,49.55,24.6%,40.42,40.42,33.67,22.01,7.6%,1.59,—,11.0%,10.6%,10.9,SELLING,$-3.6M,0,2,✅ 4/4,↑0 ↓0,$3.95B,Process Industries,NYSE
+UFPI,"UFP Industries, Inc.",70.76,118.00,40.0%,79.82,79.82,58.04,34.05,11.4%,1.27,—,7.2%,5.7%,5.8,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$3.86B,Non-Energy Minerals,NASDAQ
+MTH,Meritage Homes Corporation,54.57,85.38,36.1%,54.82,54.82,40.44,27.62,0.5%,0.70,—,5.8%,8.8%,5.5,NEUTRAL,—,0,0,🔴 1/4,↑1 ↓0,$3.52B,Consumer Durables,NYSE
+ASH,Ashland Inc.,71.73,79.50,9.8%,73.31,73.31,65.57,42.57,2.2%,1.79,—,1.3%,6.7%,2.0,NEUTRAL,—,0,0,🔴 2/4,↑0 ↓0,$3.29B,Consumer Non-Durables,NYSE
+PFSI,"PennyMac Financial Services, Inc.",60.92,160.36,62.0%,67.59,67.59,47.05,,9.9%,0.73,—,5.6%,15.3%,9.1,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$3.17B,Finance,NYSE
+CBT,Cabot Corporation,61.57,94.53,34.9%,62.34,62.34,53.00,37.66,1.2%,1.93,—,13.2%,13.0%,11.9,SELLING,$-19.6M,0,3,✅ 4/4,↑0 ↓0,$3.16B,Process Industries,NYSE
+POST,"Post Holdings, Inc.",72.35,117.28,38.3%,84.66,84.66,70.44,,14.5%,1.01,—,9.5%,12.3%,6.4,SELLING,$-32.5M,0,2,✅ 4/4,↑0 ↓0,$3.11B,Consumer Non-Durables,NYSE
+CWT,Watermark Utilities,46.99,53.82,12.7%,47.26,47.26,39.83,25.70,0.6%,1.55,—,7.6%,4.7%,5.3,SELLING,$-532K,0,5,🔴 1/4,↑0 ↓0,$2.95B,Utilities,NYSE
+CALY,Callaway Golf Company,16.38,20.28,19.2%,17.62,17.62,15.60,12.82,7.1%,1.33,—,5.7%,4.7%,3.0,SELLING,$-2.7M,0,4,✅ 4/4,—,$2.87B,Consumer Durables,NYSE
+CBU,"Community Financial System, Inc.",52.07,71.11,26.8%,53.17,53.17,46.80,29.96,2.1%,1.34,—,11.8%,4.8%,6.5,BUYING,$+94K,4,0,🔴 0/4,↑0 ↓0,$2.73B,Finance,NYSE
+SLM,SLM Corp,14.49,29.33,50.6%,17.13,17.13,13.55,10.78,15.4%,1.32,—,24.7%,11.7%,5.9,NEUTRAL,—,0,0,🔴 2/4,↑0 ↓0,$2.65B,Finance,NASDAQ
+HTO,H2O America,53.87,67.09,19.7%,55.88,55.88,48.45,31.95,3.6%,1.18,—,5.6%,8.9%,5.2,BUYING,$+147K,3,1,🔴 1/4,↑1 ↓0,$2.60B,Utilities,NASDAQ
+KBH,KB Home,39.29,67.57,41.9%,44.42,44.42,33.70,27.27,11.6%,0.62,—,4.9%,20.2%,6.6,SELLING,$-17.9M,0,4,🔴 1/4,↑2 ↓0,$2.36B,Consumer Durables,NYSE
+LCII,LCI Industries,95.41,159.66,40.2%,95.96,95.96,81.63,48.13,0.6%,1.59,—,14.1%,11.5%,8.2,NEUTRAL,—,0,0,✅ 4/4,↑0 ↓0,$2.32B,Producer Manufacturing,NYSE
+BANC,"Banc of California, Inc.",14.19,21.93,35.3%,14.32,14.32,13.83,,0.9%,0.79,—,-0.3%,8.2%,4.7,SELLING,$-210K,1,2,✅ 3/4,↑0 ↓0,$2.25B,Finance,NYSE
+BOH,Bank of Hawaii Corp,57.22,86.31,33.7%,59.89,59.89,56.42,40.15,4.5%,1.51,—,13.6%,0.0%,0.0,SELLING,$-359K,0,2,🔴 1/4,↑0 ↓0,$2.24B,Finance,NYSE
+AZTA,"Azenta, Inc.",48.95,51.98,5.8%,53.58,53.58,40.27,25.09,8.6%,1.46,—,-10.1%,12.2%,4.7,BUYING,$+8K,1,0,🔴 2/4,↑0 ↓0,$2.06B,Health Services,NASDAQ

@@ -1,0 +1,82 @@
+Ticker,Company,Price,52W High,% Off 52W High,50Q SMA,30Q SMA,50Q SMA,100Q SMA,% Below SMA,P/B Ratio,Div Yield,ROE,Short % Float,Short Ratio (Days),Insider Signal,Insider Net Value (6mo),Insider Buys,Insider Sells,EPS Beats (4Q),Analyst (90d),Market Cap,Sector,Exchange
+CMCSA,Comcast Corporation Class A,27.27,32.85,17.0%,29.38,32.77,29.38,18.60,7.2%,1.05,—,11.9%,2.4%,2.5,SELLING,$-5.4M,0,1,✅ 4/4,↑0 ↓0,$96.85B,Consumer Services,NASDAQ
+SKYD,Skydance Corporation Class B,8.03,13.81,41.8%,29.16,19.56,29.16,,72.5%,0.75,—,-2.4%,3.1%,8.4,BUYING,$+16.7M,6,0,✅ 3/4,↑0 ↓0,$40.51B,Consumer Services,NYSE
+CTSH,Cognizant Technology Solutions Corporation Class A,61.56,87.03,29.3%,62.49,66.05,62.49,40.28,1.5%,1.87,—,17.4%,5.8%,5.0,SELLING,$-1.6M,0,8,✅ 3/4,↑0 ↓0,$27.52B,Technology Services,NASDAQ
+MSTR,Strategy Inc Class A,64.10,197.00,67.5%,68.10,102.83,68.10,38.14,5.9%,0.49,—,-21.6%,9.2%,1.1,SELLING,$-2.7M,0,12,🔴 1/4,↑0 ↓0,$27.07B,Finance,NASDAQ
+CHTR,"Charter Communications, Inc. Class A",177.66,254.11,30.1%,351.46,407.39,351.46,,49.5%,1.85,—,10.6%,31.8%,3.8,SELLING,$-150K,0,1,🔴 2/4,↑0 ↓0,$22.91B,Consumer Services,NASDAQ
+GPN,Global Payments Inc.,86.50,102.91,15.9%,103.26,119.05,103.26,60.81,16.2%,0.99,—,0.6%,5.3%,4.4,NEUTRAL,—,0,0,✅ 3/4,↑2 ↓0,$22.89B,Technology Services,NYSE
+VTRS,"Viatris, Inc.",19.05,21.20,10.1%,20.02,11.43,20.02,18.40,4.9%,1.60,—,-4.2%,2.5%,3.1,—,—,0,0,✅ 4/4,↑1 ↓0,$21.84B,Health Technology,NASDAQ
+ZBH,"Zimmer Biomet Holdings, Inc.",103.13,112.55,8.4%,109.33,114.01,109.33,82.47,5.7%,1.54,—,6.0%,6.2%,4.1,SELLING,$-1.9M,0,3,✅ 4/4,↑1 ↓0,$19.52B,Health Technology,NYSE
+IFF,International Flavors & Fragrances Inc.,77.19,95.27,19.0%,94.10,90.73,94.10,63.28,18.0%,1.46,—,0.7%,6.7%,5.7,SELLING,$-1.3M,0,3,🔴 2/4,↑0 ↓0,$19.33B,Consumer Non-Durables,NYSE
+BCE,BCE Inc.,20.57,26.52,22.4%,26.74,28.56,26.74,19.11,23.1%,1.31,—,10.9%,—,4.9,—,—,0,0,✅ 3/4,↑0 ↓0,$19.14B,Communications,NYSE
+SWKS,"Skyworks Solutions, Inc.",76.51,93.24,17.9%,85.25,96.43,85.25,48.21,10.3%,2.00,—,3.0%,16.0%,8.0,NEUTRAL,—,0,0,✅ 3/4,↑0 ↓0,$17.97B,Electronic Technology,NASDAQ
+TU,TELUS Corporation,10.02,14.42,30.5%,12.28,13.76,12.28,8.35,18.4%,1.69,—,-14.2%,—,3.0,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$15.97B,Communications,NYSE
+IP,International Paper Company,29.14,50.25,42.0%,33.96,35.78,33.96,25.25,14.2%,1.17,—,-22.3%,16.6%,5.8,SELLING,$-1.2M,0,2,🟡 2/4,↑1 ↓0,$15.43B,Process Industries,NYSE
+LYB,LyondellBasell Industries NV,47.43,83.94,43.5%,58.76,63.06,58.76,,19.3%,1.36,—,12.3%,4.9%,2.3,NEUTRAL,—,0,0,🔴 2/4,↑1 ↓0,$15.33B,Process Industries,NYSE
+WY,Weyerhaeuser Company,18.63,27.75,32.9%,23.94,25.63,23.94,17.88,22.2%,1.43,—,4.8%,5.9%,3.4,BUYING,$+202K,1,0,✅ 4/4,↑0 ↓0,$13.42B,Finance,NYSE
+MKC,"McCormick & Company, Incorporated",46.73,72.41,35.5%,58.60,69.57,58.60,36.43,20.2%,1.80,—,23.4%,—,—,BUYING,$+100K,2,0,✅ 3/4,—,$12.57B,Consumer Non-Durables,NYSE
+FLUT,Flutter Entertainment Plc,71.96,226.56,68.2%,137.12,164.25,137.12,,47.5%,1.58,—,-10.8%,7.8%,4.9,SELLING,$-2.1M,0,9,🔴 2/4,↑0 ↓0,$12.51B,Consumer Services,NYSE
+CSGP,"CoStar Group, Inc.",30.91,70.57,56.2%,53.21,70.28,53.21,29.56,41.9%,1.56,—,2.2%,3.1%,2.2,BUYING,$+2.1M,1,3,✅ 4/4,↑1 ↓0,$12.44B,Technology Services,NASDAQ
+BMRN,BioMarin Pharmaceutical Inc.,63.79,70.98,10.1%,84.20,78.25,84.20,54.24,24.2%,1.97,—,-0.3%,5.5%,3.5,SELLING,$-2.1M,0,3,🔴 2/4,↑0 ↓0,$12.36B,Health Technology,NASDAQ
+STLA,Stellantis N.V.,3.00,11.47,73.8%,9.55,11.42,9.55,,68.6%,0.14,—,—,6.6%,3.8,—,—,0,0,🟡 2/3,↑0 ↓0,$11.50B,Consumer Durables,NYSE
+SIRI,SiriusXM Holdings Inc.,33.10,34.45,3.9%,38.64,38.84,38.64,30.19,14.3%,0.92,—,7.6%,18.5%,9.8,BUYING,$+25.7M,1,2,🔴 0/4,↑0 ↓0,$11.14B,Consumer Services,NASDAQ
+COO,"Cooper Companies, Inc.",58.12,85.04,31.7%,71.25,84.06,71.25,43.02,18.4%,1.31,—,7.2%,5.1%,2.3,BUYING,$+1.9M,4,0,✅ 4/4,↑1 ↓0,$10.88B,Health Technology,NASDAQ
+QXO,"QXO, Inc.",9.99,27.61,63.8%,23.41,28.37,23.41,,57.3%,0.71,—,-3.5%,12.1%,6.0,NEUTRAL,—,0,0,🟡 0/4,↑1 ↓0,$10.39B,Distribution Services,NYSE
+BXP,BXP Inc,60.77,74.94,18.9%,73.66,67.41,73.66,56.50,17.5%,1.87,—,10.4%,10.0%,10.1,SELLING,$-151K,0,1,✅ 4/4,↑0 ↓0,$9.71B,Finance,NYSE
+ALB,Albemarle Corporation,81.12,221.00,63.3%,108.80,133.62,108.80,68.55,25.4%,1.15,—,6.6%,0.1%,0.1,SELLING,$-108K,0,1,✅ 3/4,↑1 ↓0,$9.57B,Process Industries,NYSE
+KMX,"CarMax, Inc.",57.44,65.28,12.0%,73.88,80.39,73.88,48.51,22.3%,1.27,—,5.0%,9.2%,4.7,—,—,0,0,✅ 3/4,↑1 ↓0,$8.07B,Retail Trade,NYSE
+MHK,"Mohawk Industries, Inc.",131.48,158.81,17.2%,150.77,123.77,150.77,112.38,12.8%,0.93,—,6.2%,23.9%,7.7,SELLING,$-28.9M,0,11,✅ 4/4,↑1 ↓0,$7.64B,Producer Manufacturing,NYSE
+APTV,Aptiv PLC,36.54,78.49,53.4%,82.09,90.23,82.09,,55.5%,0.85,—,9.1%,7.5%,2.9,BUYING,$+8.3M,4,0,✅ 3/4,↑1 ↓0,$7.40B,Producer Manufacturing,NYSE
+WLK,Westlake Corporation,56.42,124.23,54.6%,77.31,88.79,77.31,,27.0%,0.83,—,-4.9%,12.5%,3.9,SELLING,$-3.1M,0,1,🔴 2/4,↑1 ↓0,$7.22B,Process Industries,NYSE
+VNO,Vornado Realty Trust,35.82,41.60,13.9%,39.57,31.70,39.57,33.98,9.5%,1.44,—,0.2%,0.0%,—,SELLING,$-3.1M,0,1,🟡 2/4,↑0 ↓0,$6.70B,Finance,NYSE
+EMN,Eastman Chemical Company,55.37,83.47,33.7%,66.40,72.85,66.40,43.89,16.6%,1.01,—,10.7%,6.8%,4.1,SELLING,$-74K,1,1,✅ 3/4,↑1 ↓0,$6.33B,Process Industries,NYSE
+TFX,Teleflex Incorporated,158.80,170.79,7.0%,220.47,242.86,220.47,135.02,28.0%,1.84,—,2.4%,11.9%,4.0,NEUTRAL,—,0,0,✅ 3/4,↑0 ↓0,$6.30B,Health Technology,NYSE
+CZR,"Caesars Entertainment, Inc.",29.76,30.88,3.6%,39.21,49.13,39.21,,24.1%,1.85,—,-15.1%,13.1%,7.7,SELLING,$-8.3M,0,6,🔴 0/4,—,$6.07B,Consumer Services,NASDAQ
+ZG,"Zillow Group, Inc. Class A",26.49,71.13,62.8%,50.44,59.13,50.44,,47.5%,1.41,—,-2.5%,13.6%,3.4,—,—,0,0,🟡 2/4,↑0 ↓0,$5.95B,Technology Services,NASDAQ
+ICL,ICL Group Ltd.,4.50,6.97,35.4%,4.51,5.26,4.51,,0.2%,0.93,—,5.0%,0.6%,2.4,—,—,0,0,🟡 1/4,↑0 ↓0,$5.81B,Process Industries,NYSE
+RYN,Rayonier Inc.,18.48,24.82,25.5%,20.60,22.63,20.60,15.38,10.3%,1.04,—,4.1%,4.0%,4.4,SELLING,$-142K,0,4,✅ 3/4,↑0 ↓0,$5.48B,Finance,NYSE
+INGR,Ingredion Incorporated,86.24,123.49,30.2%,88.53,93.76,88.53,57.12,2.6%,1.18,—,12.8%,8.8%,6.6,SELLING,$-170K,0,1,🔴 1/4,↑0 ↓0,$5.37B,Consumer Non-Durables,NYSE
+ST,Sensata Technologies Holding PLC,36.48,53.89,32.3%,41.65,40.68,41.65,,12.4%,1.73,—,12.7%,6.0%,4.5,SELLING,$-309K,0,1,✅ 4/4,↑1 ↓0,$5.31B,Electronic Technology,NYSE
+OTEX,Open Text Corporation,21.83,33.69,35.2%,28.70,31.63,28.70,17.71,23.9%,1.29,—,16.0%,4.7%,7.4,—,—,0,0,✅ 4/4,↑0 ↓0,$5.27B,Technology Services,NASDAQ
+CE,Celanese Corporation,44.06,70.70,37.7%,87.59,98.97,87.59,,49.7%,1.15,—,6.7%,11.3%,4.6,BUYING,$+404K,5,0,🔴 2/4,↑1 ↓0,$4.84B,Process Industries,NYSE
+BLDR,"Builders FirstSource, Inc.",44.67,131.50,66.0%,58.63,88.52,58.63,,23.8%,1.18,—,1.0%,9.7%,4.7,SELLING,$-200K,0,1,🔴 1/4,↑0 ↓0,$4.81B,Retail Trade,NYSE
+LEA,Lear Corporation,99.44,150.33,33.9%,114.90,116.85,114.90,,13.5%,0.96,—,11.6%,10.1%,5.7,SELLING,$-788K,0,2,✅ 4/4,↑1 ↓0,$4.79B,Producer Manufacturing,NYSE
+DOX,Amdocs Limited,46.80,84.95,44.9%,61.06,69.32,61.06,41.64,23.4%,1.46,—,14.5%,8.9%,4.2,BUYING,$+36K,8,2,🟡 2/4,↑0 ↓0,$4.79B,Technology Services,NASDAQ
+LKQ,LKQ Corporation,18.68,37.13,49.7%,31.85,35.49,31.85,,41.3%,0.75,—,4.1%,8.7%,5.3,BUYING,$+1.1M,3,0,🔴 0/4,↑0 ↓0,$4.71B,Consumer Durables,NASDAQ
+DLB,"Dolby Laboratories, Inc. Class A",47.60,69.95,32.0%,60.59,70.82,60.59,,21.4%,1.69,—,9.9%,14.7%,4.5,SELLING,$-1.7M,0,7,✅ 4/4,↑0 ↓0,$4.42B,Technology Services,NYSE
+AQN,Algonquin Power & Utilities Corp.,5.66,7.11,20.3%,7.01,7.71,7.01,,19.3%,0.98,—,3.9%,—,3.0,—,—,0,0,✅ 3/4,↑0 ↓0,$4.34B,Utilities,NYSE
+HHH,Howard Hughes Holdings Inc.,71.66,86.75,17.4%,92.68,76.17,92.68,,22.7%,1.08,—,3.9%,13.4%,8.5,BUYING,$+760K,2,1,✅ 3/4,↑0 ↓0,$4.28B,Finance,NYSE
+ICUI,"ICU Medical, Inc.",164.50,192.85,14.7%,165.83,165.56,165.83,103.06,0.8%,1.88,—,2.8%,7.5%,6.2,SELLING,$-7.1M,0,9,✅ 4/4,↑0 ↓0,$4.11B,Health Technology,NASDAQ
+GNTX,Gentex Corporation,19.75,26.48,25.4%,22.19,26.34,22.19,14.46,11.0%,1.63,—,15.7%,9.7%,7.1,—,—,0,0,🟡 2/4,↑0 ↓0,$4.05B,Producer Manufacturing,NASDAQ
+LBTYA,Liberty Global Ltd. Class A,11.68,13.52,13.6%,13.61,11.30,13.61,,14.2%,0.40,—,-22.3%,11.0%,3.8,—,—,0,0,🔴 2/4,↑0 ↓0,$3.93B,Communications,NASDAQ
+LBTYB,Liberty Global Ltd. Class B,16.55,29.01,43.0%,24.73,18.82,24.73,,33.1%,0.57,—,-22.3%,0.1%,0.9,—,—,0,0,—,—,$3.93B,Communications,NASDAQ
+LBTYK,Liberty Global Ltd. Class C,11.57,13.12,11.8%,13.57,11.51,13.57,,14.8%,0.40,—,-22.3%,8.0%,5.2,BUYING,$+1.5M,1,0,—,—,$3.93B,Communications,NASDAQ
+PVH,PVH Corp.,88.76,100.75,11.9%,94.98,83.52,94.98,72.28,6.6%,0.84,—,-2.3%,11.8%,4.0,BUYING,$+1.0M,1,0,✅ 4/4,↑0 ↓0,$3.88B,Consumer Non-Durables,NYSE
+STWD,"Starwood Property Trust, Inc.",10.62,18.59,42.9%,11.47,13.49,11.47,,7.4%,0.66,—,-3.8%,7.4%,3.6,BUYING,$+16.7M,2,0,🟡 1/4,↑0 ↓0,$3.87B,Finance,NYSE
+ALK,"Alaska Air Group, Inc.",34.25,60.63,43.5%,54.88,47.69,54.88,33.09,37.6%,1.08,—,-10.5%,13.5%,4.6,BUYING,$+738K,1,1,🔴 2/4,↑0 ↓0,$3.86B,Transportation,NYSE
+KRC,Kilroy Realty Corporation,32.33,40.85,20.9%,40.68,37.77,40.68,30.88,20.5%,0.73,—,0.5%,16.1%,9.1,SELLING,$-626K,0,1,🟡 2/4,↑0 ↓0,$3.80B,Finance,NYSE
+SLG,SL Green Realty Corp.,48.77,60.09,18.8%,50.78,44.49,50.78,42.50,4.0%,1.13,—,-3.2%,23.0%,11.9,SELLING,$-2.3M,0,1,🔴 2/4,↑0 ↓0,$3.71B,Finance,NYSE
+FFIN,First Financial Bankshares Inc,24.90,36.52,31.8%,26.25,32.16,26.25,15.81,5.1%,1.94,—,15.9%,8.0%,7.1,SELLING,$-296K,5,1,🟡 2/4,↑1 ↓0,$3.56B,Finance,NASDAQ
+THO,"Thor Industries, Inc.",64.33,122.83,47.6%,75.75,83.00,75.75,48.69,15.1%,0.80,—,3.7%,12.4%,5.2,NEUTRAL,—,0,0,🔴 1/4,↑1 ↓0,$3.33B,Consumer Durables,NYSE
+OLED,Universal Display Corporation,72.92,134.60,45.8%,119.10,145.49,119.10,68.29,38.8%,1.98,—,13.5%,11.2%,8.6,SELLING,$-422K,0,1,✅ 3/4,↑0 ↓0,$3.28B,Electronic Technology,NASDAQ
+ACHC,"Acadia Healthcare Company, Inc.",35.22,39.70,11.3%,48.86,49.43,48.86,30.56,27.9%,1.58,—,-43.9%,17.8%,5.7,—,—,0,0,✅ 4/4,↑0 ↓0,$3.27B,Health Services,NASDAQ
+BFH,"Bread Financial Holdings, Inc.",84.26,114.53,26.4%,97.08,57.62,97.08,76.49,13.2%,0.93,—,15.9%,0.1%,0.1,SELLING,$-8.1M,0,3,✅ 4/4,↑1 ↓0,$3.20B,Finance,NYSE
+MMS,"MAXIMUS, Inc.",60.01,100.00,40.0%,64.69,71.24,64.69,39.05,7.2%,1.72,—,22.4%,11.4%,4.7,NEUTRAL,—,0,0,✅ 4/4,—,$3.15B,Commercial Services,NYSE
+GPK,Graphic Packaging Holding Company,10.36,16.11,35.7%,14.92,17.60,14.92,9.39,30.6%,0.96,—,2.3%,8.2%,3.6,—,—,0,0,✅ 3/4,↑1 ↓0,$3.07B,Process Industries,NYSE
+COTY,Coty Inc. Class A,3.37,4.64,27.4%,11.25,7.37,11.25,,70.1%,0.96,—,-16.7%,8.2%,5.4,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$2.97B,Consumer Non-Durables,NYSE
+PPLI,People Incorporated,39.06,48.32,19.2%,41.43,56.08,41.43,23.37,5.7%,0.67,—,-5.5%,16.7%,8.2,NEUTRAL,—,0,0,🔴 1/4,↑0 ↓0,$2.93B,Technology Services,NASDAQ
+MCHB,Mechanics Bancorp. Class A,12.29,17.38,29.3%,18.66,18.63,18.66,,34.1%,1.11,—,10.2%,14.3%,9.9,—,—,0,0,🟡 2/4,↑0 ↓0,$2.85B,Finance,NASDAQ
+BTE,Baytex Energy Corp.,3.99,5.61,28.9%,4.13,2.73,4.13,,3.5%,1.81,—,—,—,1.7,NEUTRAL,—,0,0,🔴 2/4,—,$2.70B,Energy Minerals,NYSE
+IPGP,IPG Photonics Corporation,61.60,155.82,60.5%,122.74,115.87,122.74,,49.8%,1.22,—,1.9%,23.9%,8.4,SELLING,$-16.1M,1,8,✅ 3/4,↑0 ↓0,$2.62B,Electronic Technology,NASDAQ
+SFNC,Simmons First National Corporation Class A,17.40,24.50,29.0%,18.45,18.54,18.45,13.14,5.7%,0.75,—,7.8%,8.7%,4.6,NEUTRAL,—,0,0,🟡 1/4,↑0 ↓0,$2.51B,Finance,NASDAQ
+EEFT,"Euronet Worldwide, Inc.",68.29,83.97,18.7%,98.76,104.68,98.76,60.71,30.9%,1.95,—,22.0%,21.5%,7.6,BUYING,$+55K,1,0,🔴 1/4,↑0 ↓0,$2.51B,Commercial Services,NASDAQ
+FUL,H.B. Fuller Company,45.08,68.63,34.3%,51.41,58.47,51.41,35.00,12.3%,1.12,—,9.6%,5.6%,4.3,BUYING,$+492K,9,2,✅ 4/4,↑0 ↓0,$2.43B,Process Industries,NYSE
+DNOW,DNOW Inc.,12.98,17.26,24.8%,13.84,11.64,13.84,,6.2%,1.11,—,-11.3%,8.2%,6.0,SELLING,$-8.1M,0,4,🟡 2/4,↑0 ↓0,$2.34B,Distribution Services,NYSE
+KWR,Quaker Houghton,135.54,183.00,25.9%,145.34,164.91,145.34,84.79,6.7%,1.65,—,7.0%,15.2%,11.9,SELLING,$-354K,0,2,🟡 2/4,↑0 ↓0,$2.33B,Process Industries,NYSE
+PEB,Pebblebrook Hotel Trust,20.05,22.60,11.3%,21.56,16.54,21.56,,7.0%,0.96,—,-2.8%,26.6%,10.7,SELLING,$-770K,0,1,✅ 4/4,↑0 ↓0,$2.24B,Finance,NYSE
+ALGT,Allegiant Travel Company,80.98,123.63,34.5%,121.37,109.78,121.37,,33.3%,1.25,—,3.8%,9.5%,4.2,SELLING,$-194K,0,1,✅ 4/4,↑0 ↓0,$2.21B,Transportation,NASDAQ
+NOG,"Northern Oil and Gas, Inc.",20.17,31.17,35.3%,24.59,20.77,24.59,,18.0%,1.17,—,-23.0%,24.8%,13.8,NEUTRAL,—,0,0,✅ 3/4,↑1 ↓0,$2.14B,Energy Minerals,NYSE
+PBH,Prestige Consumer Healthcare Inc,44.67,71.07,37.1%,50.99,56.53,50.99,,12.4%,1.09,—,8.2%,10.3%,6.1,NEUTRAL,—,0,0,🔴 2/4,↑0 ↓0,$2.12B,Health Technology,NYSE
+XIFR,"XPLR Infrastructure, LP",10.76,13.25,18.8%,30.81,34.90,30.81,,65.1%,0.31,—,4.7%,7.2%,3.3,—,—,0,0,✅ 3/4,↑0 ↓0,$2.07B,Utilities,NYSE
+VC,Visteon Corporation,83.09,126.95,34.6%,92.62,101.31,92.62,,10.3%,1.45,—,6.8%,19.0%,6.5,NEUTRAL,—,0,0,🔴 1/4,↑1 ↓0,$2.05B,Producer Manufacturing,NASDAQ
+ROG,Rogers Corporation,114.56,169.00,32.2%,126.27,145.56,126.27,83.67,9.3%,1.67,—,3.7%,5.2%,3.3,—,—,0,0,✅ 3/4,↑0 ↓0,$2.04B,Process Industries,NYSE
